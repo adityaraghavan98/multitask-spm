@@ -18,11 +18,6 @@ Demonstrated on a composition-spread AlScN wafer using tapping-mode and DART
 topography: 35 scans over 1,117 candidate positions, 5 paired seed sites
 followed by 25 autonomously selected measurements.
 
-## Contents
-
-| File | |
-|---|---|
-| `MTGP_SPM_closed_loop.ipynb` | The experiment. ICM model, acquisition function, instrument control, closed loop. Outputs are preserved — the full 25-step run is visible without executing anything. |
 
 ## Requirements
 
