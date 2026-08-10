@@ -39,13 +39,3 @@ Research AFM with a motorized large-sample stage, driven through
   year   = {2026}
 }
 ```
-
-## Known issues
-
-Two defects were found in the model code after the experiment. They affect the
-reported hyperparameters and uncertainties, not the measurement trajectory, and
-are documented with fixes in the final section of the notebook.
-
-## License
-
-MIT
